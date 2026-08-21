@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Ubunto Travel — viagens pensadas à sua medida.">
+    <title>Ubunto Travel - Explor'Angola | Home</title>
+    <link rel="shortcut icon" href="images/branding/ub--favicon.png" type="image/x-icon">
+    <meta name="keywords" content="viagens, Angola, turismo, reservas">
+    <link href="/assets/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/animations.css">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/sections.css">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+      <div class="container">
+        <a class="navbar-brand" href="#inicio"><img src="/images/branding/ub--logo.png" alt="logo" id="ub-logo"></a>
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">Menu</button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item"><a class="nav-link" href="destination.html">Destinos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#experiencias">Experiências</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">Sobre nós</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog.html">Diário</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contacto</a></li>
+            <li class="nav-item"><a class="nav-link" href="checkin.html">Minha reserva</a></li>
+            <li class="nav-item ms-lg-3"><a class="btn btn-light btn-sm px-3" href="#reservas">Reservar agora</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero" id="inicio">
+      <div class="hero-overlay"></div>
+      <div class="container position-relative h-100 d-flex align-items-center">
+        <div class="row w-100">
+          <div class="col-lg-8 col-xl-7 text-white">
+            <p class="eyebrow">Viagens com propósito</p>
+            <h1>Descubra O que há de Melhor em Angola</h1>
+            <p class="hero-copy">Explora lugares e cria momentos marcantes com eventos e grandes aventuras a sua espera.</p>
+            <a href="#reservas" class="btn btn-primary btn-lg px-4">Planeie a sua viagem</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="booking-section" id="reservas">
+        <div class="container">
+          <div class="booking-card shadow-lg">
+            <div class="row g-0">
+              <div class="col-lg-3 booking-intro">
+                <p class="eyebrow mb-2">Comece aqui</p>
+                <h2>Faça a sua reserva</h2>
+                <p class="mb-0">Conte-nos para onde quer ir. Respondemos em até 24 horas.</p>
+              </div>
+              <div class="col-lg-9 p-4 p-md-5">
+                <form id="bookingForm" class="row g-3" novalidate>
+                  <div class="col-md-6 col-xl-4"><label class="form-label" for="destination">Destino</label><select
+                      class="form-select" id="destination" required>
+                      <option value="" selected disabled>Escolha um destino</option>
+                      <option>Luanda</option>
+                      <option>Namibe</option>
+                      <option>Bengo</option>
+                      <option>Icolo e Bengo</option>
+                      <option>Outro destino</option>
+                    </select>
+                    <div class="invalid-feedback">Selecione um destino.</div>
+                  </div>
+                  <div class="col-md-6 col-xl-4"><label class="form-label" for="checkin">Data de partida</label><input
+                      class="form-control" id="checkin" type="date" required>
+                    <div class="invalid-feedback">Indique a data de partida.</div>
+                  </div>
+                  <div class="col-md-6 col-xl-4"><label class="form-label" for="checkout">Data de regresso</label><input
+                      class="form-control" id="checkout" type="date" required>
+                    <div class="invalid-feedback">A data deve ser posterior à partida.</div>
+                  </div>
+                  <div class="col-md-6 col-xl-4"><label class="form-label" for="guests">Viajantes</label><select
+                      class="form-select" id="guests" required>
+                      <option value="1">1 viajante</option>
+                      <option value="2" selected>2 viajantes</option>
+                      <option value="3">3 viajantes</option>
+                      <option value="4">4 viajantes</option>
+                      <option value="5">5+ viajantes</option>
+                    </select></div>
+                  <div class="col-md-6 col-xl-4"><label class="form-label" for="name">Nome</label><input class="form-control"
+                      id="name" type="text" placeholder="O seu nome" required>
+                    <div class="invalid-feedback">Indique o seu nome.</div>
+                  </div>
+                  <div class="col-md-6 col-xl-4"><label class="form-label" for="email">E-mail</label><input
+                      class="form-control" id="email" type="email" placeholder="nome@exemplo.com" required>
+                    <div class="invalid-feedback">Indique um e-mail válido.</div>
+                  </div>
+                  <div class="col-12 d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3 pt-2">
+                    <small class="text-body-secondary">Pedido sem compromisso e sem pagamento agora.</small><button
+                      class="btn btn-primary px-4" type="submit">Pedir proposta</button></div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-5" id="destinos">
+        <div class="container py-lg-4">
+          <div class="row align-items-end mb-4 mb-lg-5">
+            <div class="col-lg-7">
+              <p class="eyebrow">Destinos escolhidos</p>
+              <h2 class="section-title">Inspiração para a sua próxima história.</h2>
+            </div>
+            <div class="col-lg-5">
+              <p class="text-body-secondary mb-0">Do descanso junto ao mar à descoberta de novas culturas, encontre a viagem
+                que combina consigo.</p>
+            </div>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+              <article class="destination-card"><img src="images/hero/unnamed.webp" alt="Vista urbana de Singapura">
+                <div class="destination-content"><span>Luanda</span>
+                  <h3>Baia de Luanda</h3><a href="destination.html">Descobrir →</a>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <article class="destination-card"><img src="images/hero/Quedas-de-Calandula-4.webp" alt="Praia tropical nas Maldivas">
+                <div class="destination-content"><span>Malanje</span>
+                  <h3>Quedas de Calandula</h3><a href="destination.html">Descobrir →</a>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <article class="destination-card"><img src="images/destinos/baia-farta.jpeg" alt="Paisagem de montanha">
+                <div class="destination-content"><span>Namibe</span>
+                  <h3>Baia Farta</h3><a href="destination.html">Descobrir →</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="experience-section py-5" id="experiencias">
+        <div class="container py-lg-4">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-6"><img class="img-fluid experience-image" src="images/destinos/foto_luanda.jpg"
+                alt="Viajante a explorar uma costa"></div>
+            <div class="col-lg-5 offset-lg-1">
+              <p class="eyebrow">À sua medida</p>
+              <h2 class="section-title">Mais do que uma viagem, uma Conexão.</h2>
+              <p class="text-body-secondary mt-3">A nossa equipa combina conhecimento local, alojamentos especiais e apoio
+                antes, durante e depois da partida.</p>
+              <div class="row g-3 mt-2">
+                <div class="col-6">
+                  <div class="feature">
+                    <h3>Roteiros únicos</h3>
+                    <p>Feitos ao seu ritmo.</p>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="feature">
+                    <h3>Apoio real</h3>
+                    <p>Estamos sempre perto.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-5" id="sobre">
+        <div class="container py-lg-4 text-center">
+          <p class="eyebrow">com Ubunto Travel</p>
+          <h2 class="section-title mx-auto about-title">Planeamos viagens que ainda vai querer contar quando voltar.</h2>
+          <div class="row justify-content-center mt-4 g-4">
+            <div class="col-6 col-md-3"><strong>01</strong><span>Anos a viajar</span></div>
+            <div class="col-6 col-md-3"><strong>12</strong><span>Províncias selecionadas</span></div>
+            <div class="col-6 col-md-3"><strong>20+</strong><span>Empresas parceiras</span></div>
+            <div class="col-6 col-md-3"><strong>2.500+</strong><span>Viajantes felizes</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="brand-strip py-5" aria-label="Parceiros da Ubunto Travel">
+        <div class="container text-center">
+          <div class="row row-cols-2 row-cols-md-5 g-4 align-items-center">
+            <div class="col"><span class="brand-mark">NOMAD</span></div>
+            <div class="col"><span class="brand-mark">atlas</span></div>
+            <div class="col"><span class="brand-mark">LUMEN</span></div>
+            <div class="col"><span class="brand-mark">OCEANICA</span></div>
+            <div class="col"><span class="brand-mark">TERRENO</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-5 features-section">
+        <div class="container py-lg-4">
+          <div class="row align-items-end mb-4 mb-lg-5">
+            <div class="col-lg-7">
+              <p class="eyebrow">Porquê viajar connosco</p>
+              <h2 class="section-title">Pequenos detalhes. Grandes diferenças.</h2>
+            </div>
+            <div class="col-lg-5">
+              <p class="text-body-secondary mb-0">Cada etapa é pensada para que só tenha de se preocupar em aproveitar.</p>
+            </div>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-4">
+              <article class="feature-card"><span>01</span>
+                <h3>Curadoria local</h3>
+                <p>Escolhas feitas por quem conhece realmente cada destino.</p>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="feature-card"><span>02</span>
+                <h3>Flexibilidade real</h3>
+                <p>Uma viagem desenhada em torno do seu tempo e das suas preferências.</p>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="feature-card"><span>03</span>
+                <h3>Sem surpresas</h3>
+                <p>Informação clara, recomendações honestas e apoio em cada momento.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="popular-section py-5" id="populares">
+        <div class="container py-lg-4">
+          <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4 mb-lg-5">
+            <div>
+              <p class="eyebrow">Os favoritos da estação</p>
+              <h2 class="section-title">Destinos populares</h2>
+            </div><a href="destination.html" class="text-link">Ver todas as viagens →</a>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+              <article class="popular-card"><a href="destination.html"><img src="images/destinos/mussulo.webp"
+                    alt="Costa de Cabo Verde"></a>
+                <div><span>Luanda · 7 noites</span>
+                  <h3>Mussulo</h3>
+                  <p>Desde 890 € por pessoa</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <article class="popular-card"><a href="destination.html"><img src="images/destinos/ADN_21-ECO-RESORT-PRAIA-DO-RAMIRO_8.jpg"
+                    alt="Cenário urbano em Paris"></a>
+                <div><span>Bengo · 4 noites</span>
+                  <h3>Ramiro Place</h3>
+                  <p>Desde 690 € por pessoa</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <article class="popular-card"><a href="destination.html"><img src="images/destinos/baia-farta.jpeg"
+                    alt="Natureza selvagem na Tanzânia"></a>
+                <div><span>Namibe · 9 noites</span>
+                  <h3>Safari Namibe</h3>
+                  <p>Desde 2.390 € por pessoa</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-3">
+              <article class="popular-card"><a href="destination.html"><img src="images/destinos/casa_nontanha_00001.jpg"
+                    alt="Praia de águas cristalinas"></a>
+                <div><span>Icolo e Bengo · 6 noites</span>
+                  <h3>Cacusso Place</h3>
+                  <p>Desde 1.190 € por pessoa</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-5 blog-section" id="blog">
+        <div class="container py-lg-4">
+          <div class="text-center mb-4 mb-lg-5">
+            <p class="eyebrow">Diário de viagem</p>
+            <h2 class="section-title">3 histórias para inspirar a partida.</h2>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-4">
+              <article class="blog-card"><img src="images/hero/unnamed.webp" alt="Paisagem de viagem">
+                <div class="p-4">
+                  <p>Guias · 8 min de leitura</p>
+                  <h3>Como preparar uma viagem longa sem complicações</h3><a href="blog-single.html">Ler artigo →</a>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="blog-card"><img src="images/destinos/ADN_21-ECO-RESORT-PRAIA-DO-RAMIRO_8.jpg" alt="Cidade ao pôr do sol">
+                <div class="p-4">
+                  <p>Inspiração · 5 min de leitura</p>
+                  <h3>As cidades perfeitas para uma escapadinha a dois</h3><a href="blog.html">Ler artigo →</a>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="blog-card"><img src="images/destinos/Angola-20120812-135958-00410-1240x827.jpg" alt="Mala para viajar">
+                <div class="p-4">
+                  <p>Dicas · 6 min de leitura</p>
+                  <h3>O que levar na mala para viajar mais leve</h3><a href="blog.html">Ler artigo →</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-5 testimonials-section">
+        <div class="container py-lg-4">
+          <div class="text-center mb-4 mb-lg-5">
+            <p class="eyebrow">Quem já foi</p>
+            <h2 class="section-title">Histórias que nos deixam felizes.</h2>
+          </div>
+          <div class="row g-4">
+            <div class="col-lg-4">
+              <figure class="testimonial">
+                <blockquote>“Tudo parecia muito simples: desde o primeiro contacto até ao regresso. A viagem foi mesmo nossa.”
+                </blockquote>
+                <figcaption><strong>Leonor &amp; Tiago</strong><span>Mussulo, 2026</span></figcaption>
+              </figure>
+            </div>
+            <div class="col-lg-4">
+              <figure class="testimonial">
+                <blockquote>“Descobrimos lugares que nunca teríamos encontrado sozinhos. Um roteiro com o equilíbrio
+                  perfeito.”</blockquote>
+                <figcaption><strong>Marta Cunha</strong><span>Ilha da Mariquita, 2026</span></figcaption>
+              </figure>
+            </div>
+            <div class="col-lg-4">
+              <figure class="testimonial">
+                <blockquote>“O apoio durante a viagem fez toda a diferença. Voltámos já a pensar na próxima aventura.”
+                </blockquote>
+                <figcaption><strong>Família Sousa</strong><span>Dundo, 2025</span></figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-section py-5">
+        <div class="container">
+          <div class="cta-panel text-center">
+            <p class="eyebrow">A sua próxima história</p>
+            <h2>Vamos começar a desenhá-la?</h2>
+            <p>Fale-nos da viagem que imagina. Nós tratamos de a tornar possível.</p><a class="btn btn-primary btn-lg px-4"
+              href="#reservas">Pedir a minha proposta</a>
+          </div>
+        </div>
+      </section> 
+    </main>
+
+    <footer class="footer py-5">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-md-6"><a class="navbar-brand" href="#inicio"><img src="/images/branding/ub--logo.png" alt="logo" id="ub-logo-footer"></a>
+            <p class="mb-0 mt-2">Viagens bem pensadas, histórias inesquecíveis.</p>
+          </div>
+          <div class="col-md-6 text-md-end"><a href="destination.html">Destinos</a><a href="about.html">Sobre</a><a
+              href="blog.html">Diário</a><a href="contact.html">Contacto</a><a href="checkin.html">Minha reserva</a><a
+              href="#reservas">Reservas</a></div>
+        </div>
+        <hr><small>© <span id="year"></span> Ubunto Travel. Todos os direitos reservados.</small>
+      </div>
+    </footer> 
+    <div class="modal fade" id="bookingSuccess" tabindex="-1" aria-labelledby="bookingSuccessTitle" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0">
+          <div class="modal-body text-center p-5"><i class="bi bi-check-circle-fill success-icon"></i>
+            <h2 class="h3 mt-3" id="bookingSuccessTitle">Pedido recebido!</h2>
+            <p class="text-body-secondary mb-4">Obrigado. A nossa equipa vai preparar uma proposta para si e entrar em
+              contacto brevemente.</p><button class="btn btn-primary" type="button" data-bs-dismiss="modal">Continuar a
+              explorar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="/assets/js/bootstrap.min.js" ></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

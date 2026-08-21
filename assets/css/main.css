@@ -1,0 +1,348 @@
+:root {
+    --ink: #102b38;
+    --ocean: #0e6674;
+    --orange: #e95824;
+    --sand: #f0e9d6;
+    --coral: #e96d4d;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 76px
+}
+
+body {
+    font-family: "DM Sans", sans-serif;
+    color: var(--ink)
+}
+
+#ub-logo{
+    width: 100%;
+    height: 50px;
+}
+
+h1,
+h2,
+h3,
+.navbar-brand {
+    font-family: "Playfair Display", serif
+}
+
+.navbar {
+    transition: background .25s ease, box-shadow .25s ease;
+    padding: 1rem 0
+}
+
+.navbar.scrolled {
+    background: rgba(16, 43, 56, .96);
+    box-shadow: 0 2px 18px rgba(0, 0, 0, .15)
+}
+
+.navbar-brand {
+    font-size: 1.45rem;
+    font-weight: 700;
+    letter-spacing: -.04em
+}
+
+.navbar-brand{
+    color: var(--orange);
+}
+
+.nav-link {
+    color: rgba(255, 255, 255, .86);
+    font-weight: 600;
+    font-size: .93rem
+}
+
+.nav-link:hover {
+    color: #fff
+}
+
+.hero {
+    min-height: 710px;
+    height: 100vh;
+    background: url("/images/hero/Quedas-de-Calandula-4.webp") center/cover;
+    position: relative
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(7, 29, 39, .8), rgba(7, 29, 39, .36) 60%, rgba(7, 29, 39, .1))
+}
+
+.eyebrow {
+    color: var(--orange);
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: .14em;
+    text-transform: uppercase
+}
+
+.hero h1 {
+    font-size: clamp(3rem, 7vw, 5.8rem);
+    line-height: .98;
+    letter-spacing: -.045em;
+    max-width: 760px
+}
+
+.hero-copy {
+    font-size: 1.15rem;
+    max-width: 540px;
+    margin: 1.5rem 0 2rem;
+    color: rgba(255, 255, 255, .88)
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--orange);
+    --bs-btn-border-color: var(--orange);
+    --bs-btn-hover-bg: #cf5a3d;
+    --bs-btn-hover-border-color: #cf5a3d;
+    --bs-btn-active-bg: #b94e35;
+    --bs-btn-active-border-color: #b94e35;
+    font-weight: 700
+}
+
+.booking-section {
+    background: var(--sand);
+    padding: 0 0 5rem
+}
+
+.booking-card {
+    position: relative;
+    top: -74px;
+    margin-bottom: -74px;
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden
+}
+
+.booking-intro {
+    background: var(--ocean);
+    color: white;
+    padding: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center
+}
+
+#ub-logo-footer{
+    min-height: 100%;
+    width: 50px;
+    height: 25px;
+}
+
+.booking-intro .eyebrow {
+    color: #a9d9d7
+}
+
+.booking-intro h2 {
+    font-size: 2rem
+}
+
+.booking-intro p {
+    color: rgba(255, 255, 255, .76)
+}
+
+.form-label {
+    font-size: .82rem;
+    font-weight: 700;
+    color: var(--ink)
+}
+
+.form-control,
+.form-select {
+    min-height: 47px;
+    border-color: #d7dede
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--ocean);
+    box-shadow: 0 0 0 .25rem rgba(14, 102, 116, .13)
+}
+
+.section-title {
+    font-size: clamp(2.15rem, 4vw, 3.45rem);
+    line-height: 1.04;
+    letter-spacing: -.04em
+}
+
+.destination-card {
+    height: 410px;
+    overflow: hidden;
+    position: relative;
+    border-radius: 10px;
+    background: #123
+}
+
+.destination-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .45s ease
+}
+
+.destination-card:hover img {
+    transform: scale(1.06)
+}
+
+.destination-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent 40%, rgba(4, 23, 31, .86))
+}
+
+.destination-content {
+    position: absolute;
+    z-index: 1;
+    bottom: 0;
+    width: 100%;
+    padding: 1.75rem;
+    color: #fff
+}
+
+.destination-content span {
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: .7rem;
+    letter-spacing: .12em;
+    color: var(--orange)
+}
+
+.destination-content h3 {
+    margin: .25rem 0;
+    font-size: 2rem
+}
+
+.destination-content a {
+    color: #fff;
+    font-size: .88rem;
+    font-weight: 700;
+    text-decoration: none
+}
+
+.experience-section {
+    background: var(--sand)
+}
+
+.experience-image {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 10px
+}
+
+.feature {
+    padding: 1.1rem 0;
+    border-top: 1px solid #d9d2c6
+}
+
+.feature i {
+    font-size: 1.5rem;
+    color: var(--coral)
+}
+
+.feature h3 {
+    font-size: 1.18rem;
+    margin: .45rem 0 .2rem
+}
+
+.feature p {
+    color: #637078;
+    font-size: .9rem;
+    margin: 0
+}
+
+.about-title {
+    max-width: 700px
+}
+
+.about-title+.row strong {
+    display: block;
+    font-size: 2.4rem;
+    font-family: "Playfair Display", serif;
+    color: var(--ocean)
+}
+
+.about-title+.row span {
+    font-size: .85rem;
+    color: #637078
+}
+
+.footer {
+    background: var(--ink);
+    color: rgba(255, 255, 255, .66)
+}
+
+.footer a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 1.25rem;
+    font-size: .9rem
+}
+
+.footer hr {
+    border-color: rgba(255, 255, 255, .15);
+    margin: 2rem 0 1rem
+}
+
+.success-icon {
+    color: #2da46c;
+    font-size: 3rem
+}
+
+@media(max-width:991.98px) {
+    .navbar {
+        background: rgba(16, 43, 56, .96)
+    }
+
+    .navbar-nav {
+        padding: 1rem 0
+    }
+
+    .nav-link {
+        padding: .65rem 0
+    }
+
+    .booking-intro {
+        padding: 2rem
+    }
+
+    .hero {
+        min-height: 620px
+    }
+
+    .footer a {
+        margin: 0 0 0 1rem
+    }
+}
+
+@media(max-width:575.98px) {
+    .hero {
+        min-height: 610px
+    }
+
+    .booking-card {
+        top: -44px;
+        margin-bottom: -44px
+    }
+
+    .booking-section {
+        padding-bottom: 3.5rem
+    }
+
+    .booking-intro {
+        padding: 1.75rem
+    }
+
+    .experience-image {
+        height: 370px
+    }
+
+    .footer a {
+        display: block;
+        margin: .7rem 0 0
+    }
+}

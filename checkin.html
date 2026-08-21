@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Área de reserva e check-in Vacation Master.">
+    <title>Minha reserva | Ubunto Travel</title>
+    <link rel="shortcut icon" href="images/branding/ub--favicon.png" type="image/x-icon">
+    <meta name="keywords" content="viagens, Angola, turismo, reservas">
+   <link href="/assets/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/pages.css">
+    <link rel="stylesheet" href="assets/css/checkin.css">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark py-3">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><img src="/images/branding/ub--logo.png" alt="logo" id="ub-logo"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Abrir menu"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2"><li class="nav-item"><a class="nav-link" href="destination.html">Destinos</a></li><li class="nav-item"><a class="nav-link" href="about.html">Sobre nós</a></li><li class="nav-item"><a class="nav-link" href="blog.html">Diário</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Contacto</a></li><li class="nav-item ms-lg-2"><a class="btn btn-light btn-sm px-3" href="index.html#reservas">Reservar</a></li></ul></div>
+      </div>
+    </nav>
+
+    <main>
+      <header class="account-hero"><div class="container py-5"><div class="row"><div class="col-lg-8"><p class="eyebrow">Área do viajante</p><h1 class="page-title">A sua reserva, sempre à mão.</h1><p class="lead mb-0">Entre para confirmar dados, acompanhar a reserva e fazer o check-in online quando estiver disponível.</p></div></div></div></header>
+      <section class="py-5"><div class="container py-lg-4"><div class="row g-5 align-items-start">
+        <div class="col-lg-5"><div class="login-card"><p class="eyebrow">Aceder à reserva</p><h2 class="section-title h1">Olá, viajante.</h2><p class="text-secondary">Use o e-mail da reserva e o respetivo código de confirmação.</p>
+          <form id="loginForm" class="mt-4" novalidate>
+            <div class="mb-3"><label class="form-label" for="bookingEmail">E-mail</label><input class="form-control" id="bookingEmail" type="email" placeholder="nome@exemplo.com" required><div class="invalid-feedback">Introduza um e-mail válido.</div></div>
+            <div class="mb-3"><label class="form-label" for="bookingCode">Código de reserva</label><input class="form-control text-uppercase" id="bookingCode" type="text" placeholder="Ex.: VM2026" minlength="6" required><div class="invalid-feedback">Introduza o código da reserva.</div></div>
+            <button class="btn btn-primary w-100 py-2" type="submit">Entrar na minha reserva</button>
+          </form>
+          <p class="demo-note mt-3 mb-0">Demonstração: use <strong>viajante@exemplo.com</strong> e <strong>VM2026</strong>.</p>
+        </div></div>
+        <div class="col-lg-7"><section class="reservation-state" id="reservationEmpty" aria-live="polite"><span class="state-number">01</span><h2>Consulte a reserva e faça o check-in.</h2><p>Depois de entrar, poderá confirmar passageiros, datas e o estado do check-in da sua viagem.</p><div class="state-list"><span>Dados da reserva</span><span>Check-in online</span><span>Informações da partida</span></div></section>
+          <section class="reservation-result d-none" id="reservationResult" aria-live="polite"><div class="result-header"><div><p class="eyebrow mb-1">Reserva confirmada</p><h2>Maldivas · 7 noites</h2></div><span class="status-pill">Confirmada</span></div><div class="trip-summary"><div><span>Viajante principal</span><strong>Leonor Pereira</strong></div><div><span>Código de reserva</span><strong>VM2026</strong></div><div><span>Partida</span><strong>16 setembro 2026</strong></div><div><span>Regresso</span><strong>23 setembro 2026</strong></div></div><div class="checkin-box"><div><p class="eyebrow mb-1">Check-in online</p><h3 id="checkinTitle">Disponível para validação</h3><p id="checkinText">Confirme os dados dos passageiros antes de concluir o check-in.</p></div><button class="btn btn-primary" id="checkinButton" type="button">Fazer check-in</button></div><div class="checkin-complete d-none" id="checkinComplete"><strong>Check-in concluído.</strong> Guarde o seu código de embarque: <strong>VM-8842</strong>.</div></section>
+        </div>
+      </div></div></section>
+      <section class="section-muted py-5"><div class="container"><div class="row g-4"><div class="col-md-4"><div class="info-step"><span>1</span><h3>Entre</h3><p>Use os dados enviados na confirmação da reserva.</p></div></div><div class="col-md-4"><div class="info-step"><span>2</span><h3>Valide</h3><p>Verifique os dados de todos os viajantes.</p></div></div><div class="col-md-4"><div class="info-step"><span>3</span><h3>Viaje</h3><p>Receba a confirmação do check-in online.</p></div></div></div></div></section>
+    </main>
+
+    <footer class="footer py-5">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-md-6"><a class="navbar-brand" href="#inicio"><img src="/images/branding/ub--logo.png" alt="logo" id="ub-logo-footer"></a>
+            <p class="mb-0 mt-2">Viagens bem pensadas, histórias inesquecíveis.</p>
+          </div>
+          <div class="col-md-6 text-md-end"><a href="destination.html">Destinos</a><a href="about.html">Sobre</a><a
+              href="blog.html">Diário</a><a href="contact.html">Contacto</a><a href="checkin.html">Minha reserva</a><a
+              href="#reservas">Reservas</a></div>
+        </div>
+        <hr><small>© <span id="year"></span> Ubunto Travel. Todos os direitos reservados.</small>
+      </div>
+    </footer>  
+    <scrip src="/assets/js/bootstrap.min.js" ></script>
+    <script src="assets/js/checkin.js"></script>
+  </body>
+</html>
